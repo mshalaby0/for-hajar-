@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#102d2b" />
+<meta name="description" content="A Christmas and New Year note for Hager, from Mohamed Shalaby." />
+<title>For Hager — Christmas & New Year</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --ink: #102d2b;
+  --ink-deep: #081b1b;
+  --cream: #f4efe4;
+  --paper: #fbf8f0;
+  --mist: #dce6df;
+  --gold: #d9b56d;
+  --cranberry: #9f4250;
+  --sage: #9cad9d;
+  --line: rgba(244, 239, 228, 0.22);
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'DM Sans', Arial, sans-serif;
+  --hand: 'Caveat', cursive;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--ink-deep); color: var(--cream); font-family: var(--sans); }
+button, a { font: inherit; }
+button { cursor: pointer; }
+.site-shell { min-height: 100vh; overflow: hidden; position: relative; background: radial-gradient(circle at 77% 7%, rgba(37, 84, 73, .35), transparent 23rem), var(--ink-deep); }
+.grain { position: fixed; inset: 0; opacity: .07; pointer-events: none; z-index: 10; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E"); }
+.light-field { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.light { width: 3px; height: 3px; position: absolute; border-radius: 50%; background: var(--gold); box-shadow: 0 0 14px 4px rgba(217,181,109,.42); opacity: .45; animation: shimmer 6s ease-in-out infinite; }
+.light-a { top: 12%; left: 8%; animation-delay: -1s; }.light-b { top: 27%; right: 14%; animation-delay: -4s; }.light-c { top: 58%; left: 10%; animation-delay: -2s; }.light-d { top: 72%; right: 9%; animation-delay: -5s; }.light-e { top: 39%; left: 49%; animation-delay: -3s; }.light-f { top: 88%; left: 30%; animation-delay: -1.4s; }
+@keyframes shimmer { 0%, 100% { transform: scale(.7); opacity: .2; } 50% { transform: scale(1.5); opacity: .8; } }
+.topbar, .section-pad, .footer { width: min(1180px, calc(100% - 96px)); margin-inline: auto; }
+.topbar { min-height: 92px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); position: relative; z-index: 2; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--cream); text-decoration: none; font-family: var(--serif); font-size: 23px; letter-spacing: -.02em; }
+.brand-mark { width: 21px; height: 21px; position: relative; display: inline-block; }
+.brand-mark i { width: 3px; height: 10px; position: absolute; top: 5px; left: 9px; border-radius: 4px; background: var(--gold); transform-origin: center; }.brand-mark i:nth-child(1){transform:rotate(0deg)}.brand-mark i:nth-child(2){transform:rotate(90deg)}.brand-mark i:nth-child(3){transform:rotate(45deg)}.brand-mark i:nth-child(4){transform:rotate(-45deg)}
+.top-note { color: rgba(244,239,228,.5); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; }
+.light-button { color: var(--mist); border: 1px solid rgba(220,230,223,.24); background: transparent; border-radius: 99px; padding: 10px 15px; font-size: 11px; letter-spacing: .06em; transition: background .25s, border-color .25s, color .25s; }.light-button:hover, .light-button[aria-pressed='true'] { color: var(--ink-deep); background: var(--gold); border-color: var(--gold); }.button-star { color: var(--gold); margin-right: 6px; }.light-button:hover .button-star, .light-button[aria-pressed='true'] .button-star { color: var(--ink-deep); }
+.hero { min-height: 690px; display: grid; grid-template-columns: 1.03fr .97fr; align-items: center; gap: 40px; padding-top: 86px; padding-bottom: 92px; position: relative; }
+.hero-copy { max-width: 620px; padding-left: clamp(0px, 4vw, 55px); position: relative; z-index: 1; }
+.eyebrow, .section-label { margin: 0; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }.eyebrow-line { width: 30px; height: 1px; display: inline-block; vertical-align: middle; margin-right: 10px; background: var(--gold); }.eyebrow-dot { margin-inline: 8px; opacity: .6; }
+h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.055em; line-height: .88; margin: 28px 0 24px; }h1 { font-size: clamp(78px, 10.8vw, 144px); color: var(--cream); }h1 em, h2 em { color: var(--gold); font-style: italic; font-weight: 500; }
+.hero-lede { max-width: 415px; margin: 0 0 34px; color: rgba(244,239,228,.69); font-size: 15px; line-height: 1.75; }
+.read-button { display: inline-flex; align-items: center; gap: 24px; background: var(--cream); border: 0; color: var(--ink); padding: 14px 16px 14px 19px; border-radius: 2px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; transition: transform .25s, background .25s; }.read-button:hover { transform: translateY(-3px); background: var(--gold); }.arrow { font-size: 21px; line-height: 10px; }
+.hero-art { min-height: 480px; position: relative; display: grid; place-items: center; }.bouquet-wrap { position: relative; z-index: 1; width: min(420px, 85%); animation: bouquet-drift 7s ease-in-out infinite; }.bouquet-wrap img { display: block; width: 100%; height: auto; filter: drop-shadow(0 26px 30px rgba(0,0,0,.32)); }.bouquet-glow { width: 290px; height: 290px; position: absolute; top: 17%; left: 50%; transform: translateX(-50%); border-radius: 50%; background: rgba(208, 168, 99, .11); filter: blur(34px); }.art-orbit { position: absolute; border: 1px solid rgba(220,230,223,.18); border-radius: 50%; transform: rotate(-22deg); }.orbit-one { width: 390px; height: 500px; }.orbit-two { width: 330px; height: 430px; transform: rotate(24deg); border-color: rgba(217,181,109,.29); }.art-caption { position: absolute; bottom: 16px; right: 1%; z-index: 2; color: rgba(244,239,228,.62); font-family: var(--serif); font-size: 15px; line-height: 1.15; }.art-caption i { color: var(--gold); font-size: 16px; }.caption-line { height: 1px; width: 26px; display: inline-block; vertical-align: middle; margin-right: 7px; background: var(--gold); }
+.bouquet-tag { position: absolute; z-index: 3; bottom: 13%; left: 52%; width: 108px; padding: 14px 13px 12px; transform: rotate(-7deg); background: #e8dbc1; color: var(--ink); text-align: center; box-shadow: 5px 10px 14px rgba(0,0,0,.2); }.bouquet-tag::before { content: ''; width: 7px; height: 7px; position: absolute; top: -4px; left: calc(50% - 3px); border-radius: 50%; background: var(--gold); }.bouquet-tag span { display: block; font-family: var(--serif); font-size: 19px; letter-spacing: .11em; }.bouquet-tag small { display: block; margin-top: 4px; font-family: var(--hand); font-size: 17px; color: var(--cranberry); }
+@keyframes bouquet-drift { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-7px) rotate(1deg); } }
+.transition-rule { display: flex; align-items: center; gap: 20px; color: var(--gold); }.transition-rule i { height: 1px; flex: 1; background: linear-gradient(90deg, transparent, var(--line), transparent); }.transition-rule span { font-size: 14px; }
+.note-section { display: grid; grid-template-columns: .65fr 1.35fr; gap: clamp(45px, 10vw, 145px); padding-top: 130px; padding-bottom: 130px; align-items: start; }.note-intro { padding-top: 11px; }.note-intro h2 { font-size: clamp(58px, 6.2vw, 87px); margin-top: 27px; }.side-note { margin: 35px 0 0; color: rgba(244,239,228,.47); font-family: var(--serif); font-size: 17px; line-height: 1.35; }
+.letter-card { max-width: 650px; padding: 43px clamp(28px, 5vw, 68px) 50px; color: var(--ink); background: var(--paper); position: relative; box-shadow: 0 25px 80px rgba(0,0,0,.18); transform: rotate(1deg); }.letter-card::after { content: ''; position: absolute; inset: 12px; border: 1px solid rgba(16,45,43,.16); pointer-events: none; }.letter-topline { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding-bottom: 22px; border-bottom: 1px solid rgba(16,45,43,.2); font-family: var(--hand); font-size: 28px; color: var(--cranberry); }.letter-star { color: var(--gold); font-family: var(--serif); font-size: 18px; }.letter-body { position: relative; z-index: 1; padding-top: 26px; font-family: var(--serif); font-size: clamp(19px, 2vw, 23px); line-height: 1.38; }.letter-body p { margin: 0 0 22px; }.letter-body strong { color: var(--cranberry); font-weight: 600; }.letter-signoff { position: relative; z-index: 1; margin-top: 35px; display: flex; flex-direction: column; font-family: var(--hand); color: var(--cranberry); font-size: 26px; line-height: .9; }.letter-signoff strong { font-size: 37px; font-weight: 600; color: var(--ink); transform: rotate(-3deg); margin-top: 11px; }.letter-seal { position: absolute; right: 37px; bottom: 34px; width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid rgba(159,66,80,.36); border-radius: 50%; color: var(--cranberry); font-size: 13px; }
+.wish-section { padding-bottom: 135px; }.wish-frame { max-width: 870px; margin: auto; padding: 80px 30px 75px; text-align: center; border: 1px solid rgba(217,181,109,.38); position: relative; background: radial-gradient(circle at center, rgba(40,90,76,.26), transparent 68%); }.wish-frame h2 { margin: 26px 0 20px; font-size: clamp(53px, 7.3vw, 100px); }.wish-copy { max-width: 430px; margin: auto; color: rgba(244,239,228,.61); font-size: 14px; line-height: 1.7; }.corner { width: 13px; height: 13px; position: absolute; border-color: var(--gold); border-style: solid; }.corner-tl { top: -1px; left: -1px; border-width: 1px 0 0 1px; }.corner-tr { top: -1px; right: -1px; border-width: 1px 1px 0 0; }.corner-bl { bottom: -1px; left: -1px; border-width: 0 0 1px 1px; }.corner-br { bottom: -1px; right: -1px; border-width: 0 1px 1px 0; }.wish-stars { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 31px; color: var(--gold); }.wish-stars i { width: 55px; height: 1px; background: var(--line); }
+.footer { min-height: 195px; padding-top: 38px; padding-bottom: 45px; display: flex; align-items: flex-start; justify-content: space-between; border-top: 1px solid var(--line); color: rgba(244,239,228,.55); }.footer-mark { color: var(--gold); font-size: 21px; }.footer p { margin: 0; font-family: var(--serif); font-size: 20px; line-height: 1.05; text-align: center; color: var(--cream); }.footer p span { color: var(--gold); font-style: italic; }.footer-year { font-size: 10px; letter-spacing: .14em; color: rgba(244,239,228,.4); }.footer-year b { color: var(--gold); margin-inline: 5px; }
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity .8s ease, transform .8s ease; }.reveal-delay { transition-delay: .14s; }.reveal.is-visible { opacity: 1; transform: translateY(0); }
+.lights-on .light { opacity: .9; box-shadow: 0 0 21px 7px rgba(217,181,109,.65); }.lights-on .site-shell { background: radial-gradient(circle at 58% 18%, rgba(95,91,50,.16), transparent 29rem), radial-gradient(circle at 77% 7%, rgba(37,84,73,.42), transparent 23rem), var(--ink-deep); }
+@media (max-width: 780px) { .topbar, .section-pad, .footer { width: min(100% - 42px, 600px); }.topbar { min-height: 74px; }.top-note { display: none; }.hero { min-height: auto; grid-template-columns: 1fr; gap: 20px; padding-top: 72px; padding-bottom: 70px; }.hero-copy { padding-left: 0; }.hero-lede { font-size: 14px; }.hero-art { min-height: 460px; margin-top: -2px; }.bouquet-wrap { width: min(360px, 82%); }.orbit-one { width: 310px; height: 430px; }.orbit-two { width: 265px; height: 370px; }.art-caption { right: 3%; bottom: 2px; }.note-section { grid-template-columns: 1fr; gap: 40px; padding-top: 90px; padding-bottom: 90px; }.side-note { margin-top: 20px; }.letter-card { transform: rotate(.5deg); }.wish-section { padding-bottom: 95px; }.wish-frame { padding: 62px 20px 58px; }.footer { min-height: 155px; align-items: center; }.footer p { font-size: 17px; }.footer-year { display: none; } }
+@media (max-width: 430px) { .brand { font-size: 21px; }.light-button { padding: 9px 10px; letter-spacing: 0; }.hero { padding-top: 61px; }.hero h1 { font-size: 74px; }.hero-art { min-height: 390px; }.bouquet-wrap { width: 92%; }.bouquet-tag { bottom: 12%; left: 51%; transform: scale(.86) rotate(-7deg); }.art-caption { font-size: 13px; }.note-intro h2 { font-size: 60px; }.letter-card { padding: 34px 25px 42px; }.letter-card::after { inset: 9px; }.letter-body { font-size: 20px; }.letter-signoff strong { font-size: 33px; }.letter-seal { right: 22px; bottom: 25px; }.wish-frame h2 { font-size: 54px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }.reveal { opacity: 1; transform: none; } }
+
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const bouquetUrl = 'https://hagerlove-hehuyfzx.manus.space/manus-storage/public/async-images/RZ3sJrdgQPvR6OFeGTzbEc/image-1.webp';
+
+const app = document.querySelector('#root');
+
+app.innerHTML = `
+  <div class="site-shell">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="light-field" aria-hidden="true">
+      <span class="light light-a"></span><span class="light light-b"></span><span class="light light-c"></span>
+      <span class="light light-d"></span><span class="light light-e"></span><span class="light light-f"></span>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="For Hager home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>For Hager</span>
+      </a>
+      <span class="top-note">A little December letter</span>
+      <button class="light-button" type="button" aria-pressed="false">
+        <span class="button-star">✦</span> Make a little light
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero section-pad" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A Christmas note <span class="eyebrow-dot">·</span> just for you</p>
+          <h1 id="hero-title">Merry Christmas,<br /><em>Hager.</em></h1>
+          <p class="hero-lede">Some people arrive in a year and quietly make it feel brighter. I’m really glad you became one of those people for me.</p>
+          <button class="read-button" type="button" data-scroll-to="note">
+            <span>Read my note</span><span class="arrow">↘</span>
+          </button>
+        </div>
+
+        <div class="hero-art reveal reveal-delay" aria-label="A winter bouquet made for Hager">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="bouquet-glow"></div>
+          <div class="bouquet-wrap">
+            <img src="${bouquetUrl}" alt="A natural winter bouquet made for Hager" />
+            <div class="bouquet-tag"><span>HAGER</span><small>for you</small></div>
+          </div>
+          <p class="art-caption"><span class="caption-line"></span> A winter bouquet<br /><i>with a little love tucked inside</i></p>
+        </div>
+      </section>
+
+      <div class="transition-rule section-pad" aria-hidden="true"><span>✦</span><i></i><span>✦</span></div>
+
+      <section class="note-section section-pad" id="note" aria-labelledby="note-title">
+        <div class="note-intro reveal">
+          <p class="section-label">01 / the part I wanted to say</p>
+          <h2 id="note-title">You made this year<br /><em>softer.</em></h2>
+          <p class="side-note">Keep this page for a quiet moment.<br />It was made just for you.</p>
+        </div>
+
+        <article class="letter-card reveal reveal-delay">
+          <div class="letter-topline"><span>Dear Hager,</span><span class="letter-star">✦</span></div>
+          <div class="letter-body">
+            <p>I just wanted to tell you how happy I am that we started talking. Meeting you and getting to know you has been one of the loveliest surprises of my year.</p>
+            <p>You are genuinely one of the smartest people I’ve met this year — thoughtful, bright, and somehow always kind to everyone around you. You have a way of making people feel seen, and I hope you know how special that is.</p>
+            <p>Right now, you are one of the most important people in my life. I hope we keep talking for a very, very long time — maybe for our whole lives, if life is kind enough to let us.</p>
+            <p>And I have one small Christmas wish: <strong>I hope that next Christmas, we’ll be together too.</strong></p>
+            <p>If I could go back and live that first moment again, I would still choose to meet you. I would still choose to talk to you. Every time.</p>
+          </div>
+          <div class="letter-signoff">
+            <span>With love,</span>
+            <strong>Mohamed Shalaby</strong>
+          </div>
+          <div class="letter-seal" aria-hidden="true">✦</div>
+        </article>
+      </section>
+
+      <section class="wish-section section-pad" aria-labelledby="wish-title">
+        <div class="wish-frame reveal">
+          <span class="corner corner-tl"></span><span class="corner corner-tr"></span><span class="corner corner-bl"></span><span class="corner corner-br"></span>
+          <p class="section-label">02 / one wish for the new year</p>
+          <h2 id="wish-title">May the next chapter<br />find us <em>side by side.</em></h2>
+          <p class="wish-copy">More conversations. More laughter. More ordinary days that somehow feel like the best ones.</p>
+          <div class="wish-stars" aria-hidden="true"><span>✦</span><i></i><span>✧</span><i></i><span>✦</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section-pad">
+      <span class="footer-mark" aria-hidden="true">✦</span>
+      <p>Happy Christmas, Hager.<br /><span>Here’s to a beautiful new year.</span></p>
+      <span class="footer-year">2026 <b>—</b> 2027</span>
+    </footer>
+  </div>
+`;
+
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const scrollButtons = document.querySelectorAll('[data-scroll-to]');
+scrollButtons.forEach((button) => {
+  button.addEventListener('click', () => {
+    document.getElementById(button.dataset.scrollTo)?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+  });
+});
+
+const lightButton = document.querySelector('.light-button');
+lightButton.addEventListener('click', () => {
+  const active = document.body.classList.toggle('lights-on');
+  lightButton.setAttribute('aria-pressed', String(active));
+  lightButton.innerHTML = active ? '<span class="button-star">✦</span> Keep the light' : '<span class="button-star">✦</span> Make a little light';
+});
+
+if (!reduceMotion) {
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.16 });
+  document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+} else {
+  document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-visible'));
+}
+
+</script>
+</body>
+</html>
